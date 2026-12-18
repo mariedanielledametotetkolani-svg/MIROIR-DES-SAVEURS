@@ -1,0 +1,511 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Miroir des Saveurs - Accueil</title>
+
+    <!-- Feuille de style principale -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Polices Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+
+<body>
+
+    <!-- =====================================================
+         HEADER
+         ===================================================== -->
+
+    <header class="main-header">
+
+    <span class="logo-text">
+        Miroir des Saveurs
+    </span>
+    
+    <!-- ÉLÉMENT AJOUTÉ : Le bouton menu pour les téléphones -->
+    <button class="burger-menu" id="burgerBtn" aria-label="Ouvrir le menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </button>
+
+    <!-- IDENTIFIANT AJOUTÉ : id="navMenu" -->
+    <nav class="navigation" id="navMenu" aria-label="Menu principal">
+        <a href="index.html" class="nav-link active">Accueil</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="apropos.html" class="nav-link">À propos</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="panier.html" class="cart-btn" aria-label="Voir le panier">
+            🛒
+            <span class="cart-count" id="global-cart-count">0</span>
+        </a>
+    </div>
+
+</header>
+
+    <!-- =====================================================
+         1. BANNIÈRE PRINCIPALE
+         ===================================================== -->
+
+    <main>
+
+        <section class="home-hero">
+
+            <div class="home-hero-overlay"></div>
+
+
+            <div class="home-hero-content">
+
+                <span class="home-hero-subtitle">
+                    BIENVENUE CHEZ
+                </span>
+
+
+                <h1 class="home-hero-title">
+                    Miroir des Saveurs
+                </h1>
+
+
+                <p class="home-hero-text">
+                    Une cuisine généreuse, élégante et inspirée
+                    des saveurs d'Afrique.
+                </p>
+
+
+                <div class="home-hero-buttons">
+
+                    <a
+                        href="menu.html"
+                        class="btn btn-primary"
+                    >
+                        Découvrir le menu
+                    </a>
+
+                    <a
+                        href="apropos.html"
+                        class="btn btn-secondary"
+                    >
+                        Notre histoire
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             2. PETITE PRÉSENTATION
+             ================================================= -->
+
+        <section class="home-introduction">
+
+            <div class="home-introduction-content">
+
+                <span class="home-section-label">
+                    NOTRE UNIVERS
+                </span>
+
+
+                <h2>
+                    Une cuisine qui raconte une histoire
+                </h2>
+
+
+                <p>
+                    Chez Miroir des Saveurs, chaque recette est pensée
+                    pour faire découvrir une cuisine africaine généreuse,
+                    authentique et raffinée.
+                </p>
+
+
+                <p>
+                    Des produits soigneusement sélectionnés, des recettes
+                    inspirées de nos traditions et une présentation moderne
+                    pour une expérience unique.
+                </p>
+
+
+                <a
+                    href="apropos.html"
+                    class="btn-action-outline"
+                >
+                    En savoir plus
+                </a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             3. NOS VALEURS
+             ================================================= -->
+
+        <section class="values-section">
+
+            <div class="section-title">
+
+                <span class="home-section-label">
+                    NOS ENGAGEMENTS
+                </span>
+
+                <h2>
+                    Ce qui nous distingue
+                </h2>
+
+                <p>
+                    Quatre valeurs au cœur de notre cuisine.
+                </p>
+
+            </div>
+
+
+            <div class="values-grid">
+
+
+                <!-- QUALITÉ -->
+                <article class="value-card">
+
+                    <span class="value-icon">
+                        ✨
+                    </span>
+
+                    <h3>
+                        Qualité
+                    </h3>
+
+                    <p>
+                        Des produits sélectionnés avec soin
+                        pour préserver la qualité de chaque recette.
+                    </p>
+
+                </article>
+
+
+                <!-- CONVIVIALITÉ -->
+                <article class="value-card">
+
+                    <span class="value-icon">
+                        🤝
+                    </span>
+
+                    <h3>
+                        Convivialité
+                    </h3>
+
+                    <p>
+                        Une atmosphère chaleureuse où chaque client
+                        est accueilli avec attention.
+                    </p>
+
+                </article>
+
+
+                <!-- ÉLÉGANCE -->
+                <article class="value-card">
+
+                    <span class="value-icon">
+                        🍴
+                    </span>
+
+                    <h3>
+                        Élégance
+                    </h3>
+
+                    <p>
+                        Des plats généreux présentés avec simplicité
+                        et raffinement.
+                    </p>
+
+                </article>
+
+
+                <!-- DÉCOUVERTE -->
+                <article class="value-card">
+
+                    <span class="value-icon">
+                        🌍
+                    </span>
+
+                    <h3>
+                        Découverte
+                    </h3>
+
+                    <p>
+                        Une invitation à découvrir différentes
+                        saveurs et traditions africaines.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             4. SPÉCIALITÉS DU CHEF
+             ================================================= -->
+
+        <section class="specialities-section">
+
+            <div class="section-title">
+
+                <span class="home-section-label">
+                    NOTRE CARTE
+                </span>
+
+                <h2>
+                    Les spécialités du Chef
+                </h2>
+
+                <p>
+                    Quelques-unes des saveurs incontournables
+                    de Miroir des Saveurs.
+                </p>
+
+            </div>
+
+
+            <div class="products-grid">
+
+
+                <!-- PLAT 1 -->
+                
+
+
+                <!-- PLAT 2 -->
+                <article class="product-card">
+
+                    <div class="product-image-box">
+
+                        <img
+                            src="../imag.html/A propos.html/foufou excellent1.jpg"
+                            alt="Foufou Excellence"
+                            class="product-img"
+                        >
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <h3>
+                            Foufou Excellence
+                        </h3>
+
+                        <p class="product-desc">
+                            Une spécialité généreuse servie avec
+                            une sauce savoureuse.
+                        </p>
+
+
+                        <div class="product-footer">
+
+                            <span class="product-price">
+                                4 500 F CFA
+                            </span>
+
+                            <a
+                                href="menu.html"
+                                class="btn-view-item"
+                            >
+                                Voir le menu
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- PLAT 3 -->
+                <article class="product-card">
+
+                    <div class="product-image-box">
+
+                        <img
+                            src="../imag.html/plat.html/thieboudienne.jpeg"
+                            alt="Thiéboudienne"
+                            class="product-img"
+                        >
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <h3>
+                            Thiéboudienne
+                        </h3>
+
+                        <p class="product-desc">
+                            Riz parfumé, poisson et légumes
+                            aux saveurs traditionnelles.
+                        </p>
+
+
+                        <div class="product-footer">
+
+                            <span class="product-price">
+                                5 500 F CFA
+                            </span>
+
+                            <a
+                                href="menu.html"
+                                class="btn-view-item"
+                            >
+                                Voir le menu
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- PLAT 4 -->
+                <article class="product-card">
+
+                    <div class="product-image-box">
+
+                        <img
+                            src="../imag.html/plat.html/alloco piment.webp"
+                            alt="Alloco"
+                            class="product-img"
+                        >
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <h3>
+                            Alloco
+                        </h3>
+
+                        <p class="product-desc">
+                            Bananes plantains dorées,
+                            fondantes et savoureuses.
+                        </p>
+
+
+                        <div class="product-footer">
+
+                            <span class="product-price">
+                                5 500 F CFA
+                            </span>
+
+                            <a
+                                href="menu.html"
+                                class="btn-view-item"
+                            >
+                                Voir le menu
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <div class="home-menu-button">
+
+                <a
+                    href="menu.html"
+                    class="btn btn-primary"
+                >
+                    Voir toute la carte
+                </a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             5. APPEL À L'ACTION
+             ================================================= -->
+
+        <section class="home-cta">
+
+            <div class="home-cta-content">
+
+                <span class="home-section-label">
+                    UNE ENVIE GOURMANDE ?
+                </span>
+
+
+                <h2>
+                    Laissez-vous tenter par nos saveurs
+                </h2>
+
+
+                <p>
+                    Découvrez notre carte et choisissez
+                    votre prochaine expérience culinaire.
+                </p>
+
+
+                <a
+                    href="menu.html"
+                    class="btn btn-primary"
+                >
+                    👌👌Découvrir le menu
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+         ===================================================== -->
+
+    <footer class="main-footer">
+
+        <p>
+            &copy; 2026 Miroir des Saveurs.
+            Tous droits réservés.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>

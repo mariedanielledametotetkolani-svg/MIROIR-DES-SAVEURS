@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Miroir des Saveurs - Notre Menu Gastronomique</title>
+
+    <!-- Feuille de style principale -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Polices Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- =========================================================
+         BARRE DE NAVIGATION SÉMANTIQUE
+         ========================================================= -->
+    <header class="main-header">
+
+        <div class="logo">
+            <span class="logo-text">Miroir des Saveurs</span>
+        </div>
+
+        <nav class="navigation" aria-label="Menu principal">
+            <a href="index.html" class="nav-link">Accueil</a>
+            <a href="menu.html" class="nav-link active">Menu</a>
+            <a href="apropos.html" class="nav-link">À propos</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="panier.html"
+               class="cart-btn"
+               aria-label="Voir le panier e-commerce">
+                🛒
+                <span class="cart-count" id="global-cart-count">0</span>
+            </a>
+        </div>
+
+    </header>
+
+
+    <!-- =========================================================
+         ZONE PRINCIPALE DE LA PAGE
+         ========================================================= -->
+    <main class="menu-page-container">
+
+        <!-- TITRE DE LA PAGE -->
+        
+
+    <!-- ================= CONTENU PRINCIPAL ================= -->
+
+    <main class="container page-cart">
+
+        <h1 class="page-title">
+            Votre Panier
+        </h1>
+
+        <div class="cart-grid">
+
+
+            <!-- ================= ARTICLES ================= -->
+
+            <section class="cart-items-section">
+
+                <!-- PANIER VIDE -->
+
+                <div
+                    id="empty-cart-message"
+                    class="hidden"
+                >
+
+                    <p>
+                        Votre panier est actuellement vide.
+                    </p>
+
+                    <a
+                        href="menu.html"
+                        class="btn btn-secondary"
+                    >
+                        .....Découvrir le menu
+                    </a>
+
+                </div>
+
+
+                <!-- TABLE DU PANIER -->
+
+                <table
+                    class="cart-table"
+                    id="cart-table-content"
+                >
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Produit</th>
+
+                            <th>Prix</th>
+
+                            <th>Quantité</th>
+
+                            <th>Total</th>
+
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="cart-items">
+
+                        
+
+    
+                    
+                        
+
+                    </tbody>
+
+                </table>
+
+
+                <!-- CONTINUER LES ACHATS -->
+
+                <div class="cart-actions-left">
+
+                    <a
+                        href="menu.html"
+                        class="btn btn-secondary"
+                    >
+                        ←... Continuer mes achats
+                    </a>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- ================= RÉSUMÉ ================= -->
+
+            <aside class="cart-summary-section">
+
+                <div class="summary-box">
+
+                    <h2>
+                        Résumé de la commande
+                    </h2>
+
+
+                    <div class="summary-totals">
+
+
+                        <!-- SOUS-TOTAL -->
+
+                        <div class="summary-line">
+
+                            <span>
+                                Sous-total
+                            </span>
+
+                            <span id="summary-subtotal">
+                                0 F CFA
+                            </span>
+
+                        </div>
+
+
+                        <!-- LIVRAISON -->
+
+                        <div class="summary-line">
+
+                            <span>
+                                Frais de livraison
+                            </span>
+
+                            <span id="summary-delivery">
+                                1 000 F CFA
+                            </span>
+
+                        </div>
+
+
+                        <p class="delivery-notice">
+
+                            Livraison gratuite pour les
+                            commandes éligibles.
+
+                        </p>
+
+
+                        <hr class="summary-divider">
+
+
+                        <!-- TOTAL -->
+
+                        <div
+                            class="summary-line total-row"
+                        >
+
+                            <span>
+                                Total
+                            </span>
+
+                            <span id="summary-total">
+                                0 F CFA
+                            </span>
+
+                        </div>
+
+
+                    </div>
+
+
+                    <!-- PASSER COMMANDE -->
+
+                    <div class="cart-actions-right">
+
+                        <a
+                            href="commander.html"
+                            class="btn btn-primary btn-block"
+                            id="checkout-button"
+                        >
+                            .....Passer la commande 🔒
+                                
+                            
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="main-footer">
+        <p>
+            &copy; 2026 Miroir des Saveurs. Tous droits réservés.
+        </p>
+    </footer>
+
+
+    <!-- =========================================================
+         JAVASCRIPT DU PANIER
+         ========================================================= -->
+    <script src="../js/script.js"></script>
+
+</body>
+</html>

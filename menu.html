@@ -1,0 +1,1577 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Miroir des Saveurs - Notre Menu Gastronomique</title>
+
+<!-- Feuille de style principale -->
+<link rel="stylesheet" href="../css/style.css">
+
+<!-- Polices Google -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+
+<!-- =====================================================
+     BARRE DE NAVIGATION
+     ===================================================== -->
+
+<header class="main-header">
+
+    <div class="logo">
+        <span class="logo-text">Miroir des Saveurs</span>
+    </div>
+
+    <nav class="navigation" aria-label="Menu principal">
+
+        <a href="index.html" class="nav-link">
+            Accueil
+        </a>
+
+        <a href="menu.html" class="nav-link active">
+            Menu
+        </a>
+
+        <a href="apropos.html" class="nav-link">
+            À propos
+        </a>
+
+        <a href="contact.html" class="nav-link">
+            Contact
+        </a>
+
+    </nav>
+
+    <div class="header-actions">
+
+        <a
+            href="panier.html"
+            class="cart-btn"
+            aria-label="Voir le panier e-commerce"
+        >
+            🛒
+            <span class="cart-count" id="global-cart-count">0</span>
+        </a>
+
+    </div>
+
+</header>
+
+
+<!-- =====================================================
+     CONTENU PRINCIPAL
+     ===================================================== -->
+
+<main class="menu-page-container">
+
+
+    <!-- =====================================================
+         TITRE DE LA PAGE
+         ===================================================== -->
+
+    <header class="page-title">
+
+        <h1>Notre Carte Gastronomique</h1>
+
+        <p>
+            Nos créations exclusives préparées avec passion
+            pour éveiller vos sens
+        </p>
+
+    </header>
+
+
+    <!-- =====================================================
+         SECTION 1 : LES ENTRÉES
+         ===================================================== -->
+
+    <section class="menu-category" aria-labelledby="cat-entrees">
+
+        <header class="category-header">
+
+            <h2 id="cat-entrees">
+                🥣 Les Entrées
+            </h2>
+
+        </header>
+
+
+        <div class="menu-products-grid">
+
+
+            <!-- ================= PLAT 1 ================= -->
+
+            <article class="menu-product-card">
+
+                <figure class="product-figure">
+
+                    <img
+                        src="../imag.html/plat.html/pastsl.jpg"
+                        alt="Pastels Dorés"
+                        class="menu-product-img"
+                    >
+
+                </figure>
+
+
+                <div class="menu-product-info">
+
+                    <h3>Pastels Dorés</h3>
+
+                    <p>
+                        Petits beignets farcis au poisson épicé,
+                        servis avec une sauce tomate piquante maison.
+                    </p>
+
+
+                    <footer class="menu-product-footer">
+
+                        <span class="price">
+                            2 000 F CFA
+                        </span>
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Diminuer la quantité"
+                        >
+                            -
+                        </button>
+
+                        <input
+                            type="number"
+                            value="1"
+                            min="1"
+                            class="quantity-input"
+                            aria-label="Quantité"
+                        >
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Augmenter la quantité"
+                        >
+                            +
+                        </button>
+
+
+                        <div class="menu-actions-block">
+
+                            <a
+                                href="plat.html?id=pastel"
+                                class="btn-action-outline"
+                            >
+                                Détails
+                            </a>
+
+                            <button
+                                type="button"
+                                class="btn-add-cart-dynamic"
+                                data-id="pastel"
+                                data-name="Pastels Dorés"
+                                data-price="2000"
+                            >
+                                Ajouter 🛒
+                            </button>
+
+                        </div>
+
+                    </footer>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- ================= PLAT 2 ================= -->
+
+            <article class="menu-product-card">
+
+                <figure class="product-figure">
+
+                    <img
+                        src="../imag.html/A propos.html/veloute1.jpg"
+                        alt="Velouté du Jardin"
+                        class="menu-product-img"
+                    >
+
+                </figure>
+
+
+                <div class="menu-product-info">
+
+                    <h3>Velouté du Jardin</h3>
+
+                    <p>
+                        Soupe onctueuse de légumes locaux de saison
+                        et éclats de graines de courge grillées.
+                    </p>
+
+
+                    <footer class="menu-product-footer">
+
+                        <span class="price">
+                            3 000 F CFA
+                        </span>
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Diminuer la quantité"
+                        >
+                            -
+                        </button>
+
+                        <input
+                            type="number"
+                            value="1"
+                            min="1"
+                            class="quantity-input"
+                            aria-label="Quantité"
+                        >
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Augmenter la quantité"
+                        >
+                            +
+                        </button>
+
+
+                        <div class="menu-actions-block">
+
+                            <a
+                                href="plat.html?id=veloute"
+                                class="btn-action-outline"
+                            >
+                                Détails
+                            </a>
+
+                            <button
+                                type="button"
+                                class="btn-add-cart-dynamic"
+                                data-id="veloute"
+                                data-name="Velouté du Jardin"
+                                data-price="3000"
+                            >
+                                Ajouter 🛒
+                            </button>
+
+                        </div>
+
+                    </footer>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         SECTION 2 : LES PLATS PRINCIPAUX
+         ===================================================== -->
+
+    <section class="menu-category" aria-labelledby="cat-plats">
+
+        <header class="category-header">
+
+            <h2 id="cat-plats">
+                🍴 Les Plats Principaux
+            </h2>
+
+        </header>
+
+
+        <div class="menu-products-grid">
+
+
+            <!-- ================= PLAT 3 ================= -->
+
+            <article class="menu-product-card">
+
+                <figure class="product-figure">
+
+                    <img
+                        src="../imag.html/plat.html/plat1.jpeg"
+                        alt="Riz au Gras Impérial"
+                        class="menu-product-img"
+                    >
+
+                </figure>
+
+
+                <div class="menu-product-info">
+
+                    <h3>Riz au Gras Impérial</h3>
+
+                    <p>
+                        Riz parfumé mijoté dans son jus de viande,
+                        servi avec un poulet braisé extra tendre.
+                    </p>
+
+
+                    <footer class="menu-product-footer">
+
+                        <span class="price">
+                            5 000 F CFA
+                        </span>
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Diminuer la quantité"
+                        >
+                            -
+                        </button>
+
+                        <input
+                            type="number"
+                            value="1"
+                            min="1"
+                            class="quantity-input"
+                            aria-label="Quantité"
+                        >
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Augmenter la quantité"
+                        >
+                            +
+                        </button>
+
+
+                        <div class="menu-actions-block">
+
+                            <a
+                                href="plat.html?id=plat1"
+                                class="btn-action-outline"
+                            >
+                                Détails
+                            </a>
+
+                            <button
+                                type="button"
+                                class="btn-add-cart-dynamic"
+                                data-id="plat1"
+                                data-name="Riz au Gras Impérial"
+                                data-price="5000"
+                            >
+                                Ajouter 🛒
+                            </button>
+
+                        </div>
+
+                    </footer>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- ================= PLAT 4 ================= -->
+
+            <article class="menu-product-card">
+
+                <figure class="product-figure">
+
+                    <img
+                        src="../imag.html/A propos.html/foufou1.jpg"
+                        alt="Foufou Excellence"
+                        class="menu-product-img"
+                    >
+
+                </figure>
+
+
+                <div class="menu-product-info">
+
+                    <h3>Foufou Excellence</h3>
+
+                    <p>
+                        Foufou traditionnel pilé à la texture parfaite,
+                        accompagné d'une sauce graine onctueuse.
+                    </p>
+
+
+                    <footer class="menu-product-footer">
+
+                        <span class="price">
+                            4 500 F CFA
+                        </span>
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Diminuer la quantité"
+                        >
+                            -
+                        </button>
+
+                        <input
+                            type="number"
+                            value="1"
+                            min="1"
+                            class="quantity-input"
+                            aria-label="Quantité"
+                        >
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Augmenter la quantité"
+                        >
+                            +
+                        </button>
+
+
+                        <div class="menu-actions-block">
+
+                            <a
+                                href="plat.html?id=plat2"
+                                class="btn-action-outline"
+                            >
+                                Détails
+                            </a>
+
+                            <button
+                                type="button"
+                                class="btn-add-cart-dynamic"
+                                data-id="plat2"
+                                data-name="Foufou Excellence"
+                                data-price="4500"
+                            >
+                                Ajouter 🛒
+                            </button>
+
+                        </div>
+
+                    </footer>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- ================= PLAT 5 ================= -->
+
+            <article class="menu-product-card">
+
+                <figure class="product-figure">
+
+                    <img
+                        src="../imag.html/plat.html/thieboudienne.jpeg"
+                        alt="Thiéboudienne Penda Mbaye"
+                        class="menu-product-img"
+                    >
+
+                </figure>
+
+
+                <div class="menu-product-info">
+
+                    <h3>Thiéboudienne Penda Mbaye</h3>
+
+                    <p>
+                        Le célèbre riz au poisson rouge sénégalais,
+                        farci au persil et accompagné de ses légumes fondants.
+                    </p>
+
+
+                    <footer class="menu-product-footer">
+
+                        <span class="price">
+                            5 500 F CFA
+                        </span>
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Diminuer la quantité"
+                        >
+                            -
+                        </button>
+
+                        <input
+                            type="number"
+                            value="1"
+                            min="1"
+                            class="quantity-input"
+                            aria-label="Quantité"
+                        >
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Augmenter la quantité"
+                        >
+                            +
+                        </button>
+
+
+                        <div class="menu-actions-block">
+
+                            <a
+                                href="plat.html?id=thieb"
+                                class="btn-action-outline"
+                            >
+                                Détails
+                            </a>
+
+                            <button
+                                type="button"
+                                class="btn-add-cart-dynamic"
+                                data-id="thieb"
+                                data-name="Thiéboudienne Penda Mbaye"
+                                data-price="5500"
+                            >
+                                Ajouter 🛒
+                            </button>
+
+                        </div>
+
+                    </footer>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- ================= PLAT 6 ================= -->
+
+            <article class="menu-product-card">
+
+                <figure class="product-figure">
+
+                    <img
+                        src="../imag.html/plat.html/poulet braiser prestige.jpeg"
+                        alt="Dibi de Poulet Prestige"
+                        class="menu-product-img"
+                    >
+
+                </figure>
+
+
+                <div class="menu-product-info">
+
+                    <h3>Dibi de Poulet Prestige</h3>
+
+                    <p>
+                        Poulet mariné aux épices secrètes, grillé au bois,
+                        servi avec oignons moutardés et frites maison.
+                    </p>
+
+
+                    <footer class="menu-product-footer">
+
+                        <span class="price">
+                            6 000 F CFA
+                        </span>
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Diminuer la quantité"
+                        >
+                            -
+                        </button>
+
+                        <input
+                            type="number"
+                            value="1"
+                            min="1"
+                            class="quantity-input"
+                            aria-label="Quantité"
+                        >
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Augmenter la quantité"
+                        >
+                            +
+                        </button>
+
+
+                        <div class="menu-actions-block">
+
+                            <a
+                                href="plat.html?id=dibi"
+                                class="btn-action-outline"
+                            >
+                                Détails
+                            </a>
+
+                            <button
+                                type="button"
+                                class="btn-add-cart-dynamic"
+                                data-id="dibi"
+                                data-name="Dibi de Poulet Prestige"
+                                data-price="6000"
+                            >
+                                Ajouter 🛒
+                            </button>
+
+                        </div>
+
+                    </footer>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- ================= PLAT 7 ================= -->
+
+            <article class="menu-product-card">
+
+                <figure class="product-figure">
+
+                    <img
+                        src="../imag.html/plat.html/attieke.jpg"
+                        alt="Garba Royal"
+                        class="menu-product-img"
+                    >
+
+                </figure>
+
+
+                <div class="menu-product-info">
+
+                    <h3>Garba Royal</h3>
+
+                    <p>
+                        Semoule de manioc (attiéké) texturée,
+                        accompagnée de morceaux de thon frit,
+                        piments frais et oignons.
+                    </p>
+
+
+                    <footer class="menu-product-footer">
+
+                        <span class="price">
+                            3 500 F CFA
+                        </span>
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Diminuer la quantité"
+                        >
+                            -
+                        </button>
+
+                        <input
+                            type="number"
+                            value="1"
+                            min="1"
+                            class="quantity-input"
+                            aria-label="Quantité"
+                        >
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Augmenter la quantité"
+                        >
+                            +
+                        </button>
+
+
+                        <div class="menu-actions-block">
+
+                            <a
+                                href="plat.html?id=garba"
+                                class="btn-action-outline"
+                            >
+                                Détails
+                            </a>
+
+                            <button
+                                type="button"
+                                class="btn-add-cart-dynamic"
+                                data-id="garba"
+                                data-name="Garba Royal"
+                                data-price="3500"
+                            >
+                                Ajouter 🛒
+                            </button>
+
+                        </div>
+
+                    </footer>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         SECTION 3 : DOUCEURS & INFUSIONS
+         ===================================================== -->
+
+    <section class="menu-category" aria-labelledby="cat-boissons">
+
+        <header class="category-header">
+
+            <h2 id="cat-boissons">
+                🍰 Douceurs &amp; Infusions
+            </h2>
+
+        </header>
+
+
+        <div class="menu-products-grid">
+
+
+            <!-- ================= PLAT 8 ================= -->
+
+            <article class="menu-product-card">
+
+                <figure class="product-figure">
+
+                    <img
+                        src="../imag.html/plat.html/jus bissap.jpeg"
+                        alt="Infusion Intense de Bissap"
+                        class="menu-product-img"
+                    >
+
+                </figure>
+
+
+                <div class="menu-product-info">
+
+                    <h3>Infusion Intense de Bissap</h3>
+
+                    <p>
+                        Fleurs d'hibiscus infusées glacées,
+                        relevées à la menthe fraîche et une pointe de vanille.
+                    </p>
+
+
+                    <footer class="menu-product-footer">
+
+                        <span class="price">
+                            1 500 F CFA
+                        </span>
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Diminuer la quantité"
+                        >
+                            -
+                        </button>
+
+                        <input
+                            type="number"
+                            value="1"
+                            min="1"
+                            class="quantity-input"
+                            aria-label="Quantité"
+                        >
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Augmenter la quantité"
+                        >
+                            +
+                        </button>
+
+
+                        <div class="menu-actions-block">
+
+                            <a
+                                href="plat.html?id=bissap"
+                                class="btn-action-outline"
+                            >
+                                Détails
+                            </a>
+
+                            <button
+                                type="button"
+                                class="btn-add-cart-dynamic"
+                                data-id="bissap"
+                                data-name="Infusion Intense de Bissap"
+                                data-price="1500"
+                            >
+                                Ajouter 🛒
+                            </button>
+
+                        </div>
+
+                    </footer>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- ================= PLAT 9 ================= -->
+
+            <article class="menu-product-card">
+
+                <figure class="product-figure">
+
+                    <img
+                        src="../imag.html/plat.html/jus bouye.jpeg"
+                        alt="Jus de Bouye Exotique"
+                        class="menu-product-img"
+                    >
+
+                </figure>
+
+
+                <div class="menu-product-info">
+
+                    <h3>Jus de Bouye Exotique</h3>
+
+                    <p>
+                        Nectar de fruit du baobab onctueux,
+                        adouci au lait concentré et parfumé à la fleur d'oranger.
+                    </p>
+
+
+                    <footer class="menu-product-footer">
+
+                        <span class="price">
+                            1 500 F CFA
+                        </span>
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Diminuer la quantité"
+                        >
+                            -
+                        </button>
+
+                        <input
+                            type="number"
+                            value="1"
+                            min="1"
+                            class="quantity-input"
+                            aria-label="Quantité"
+                        >
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Augmenter la quantité"
+                        >
+                            +
+                        </button>
+
+
+                        <div class="menu-actions-block">
+
+                            <a
+                                href="plat.html?id=bouye"
+                                class="btn-action-outline"
+                            >
+                                Détails
+                            </a>
+
+                            <button
+                                type="button"
+                                class="btn-add-cart-dynamic"
+                                data-id="bouye"
+                                data-name="Jus de Bouye Exotique"
+                                data-price="1500"
+                            >
+                                Ajouter 🛒
+                            </button>
+
+                        </div>
+
+                    </footer>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- ================= PLAT 10 ================= -->
+
+            <article class="menu-product-card">
+
+                <figure class="product-figure">
+
+                    <img
+                        src="../imag.html/plat.html/moelleuxchoco.jpg"
+                        alt="Moelleux Chocolat et Piment"
+                        class="menu-product-img"
+                    >
+
+                </figure>
+
+
+                <div class="menu-product-info">
+
+                    <h3>Moelleux Chocolat &amp; Piment</h3>
+
+                    <p>
+                        Cœur coulant au chocolat noir corsé,
+                        relevé d'une infime pincée de piment doux
+                        pour le contraste.
+                    </p>
+
+
+                    <footer class="menu-product-footer">
+
+                        <span class="price">
+                            2 500 F CFA
+                        </span>
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Diminuer la quantité"
+                        >
+                            -
+                        </button>
+
+                        <input
+                            type="number"
+                            value="1"
+                            min="1"
+                            class="quantity-input"
+                            aria-label="Quantité"
+                        >
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Augmenter la quantité"
+                        >
+                            +
+                        </button>
+
+
+                        <div class="menu-actions-block">
+
+                            <a
+                                href="plat.html?id=moelleux"
+                                class="btn-action-outline"
+                            >
+                                Détails
+                            </a>
+
+                            <button
+                                type="button"
+                                class="btn-add-cart-dynamic"
+                                data-id="moelleux"
+                                data-name="Moelleux Chocolat & Piment"
+                                data-price="2500"
+                            >
+                                Ajouter 🛒
+                            </button>
+
+                        </div>
+
+                    </footer>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         SECTION 4 : SPÉCIALITÉS TOGOLAISES & SAVEURS D'AFRIQUE
+         ===================================================== -->
+
+    <section class="menu-category" aria-labelledby="cat-togo">
+
+        <header class="category-header">
+
+            <h2 id="cat-togo">
+                🇹🇬 Spécialités Togolaises &amp; Saveurs d'Afrique
+            </h2>
+
+        </header>
+
+
+        <div class="menu-products-grid">
+
+
+            <!-- ================= PLAT 11 ================= -->
+
+            <article class="menu-product-card">
+
+                <figure class="product-figure">
+
+                    <img
+                        src="../imag.html/plat.html/yassa.jpg"
+                        alt="Poulet Yassa Prestige"
+                        class="menu-product-img"
+                    >
+
+                </figure>
+
+
+                <div class="menu-product-info">
+
+                    <h3>Poulet Yassa Prestige</h3>
+
+                    <p>
+                        Poulet délicatement mariné aux épices,
+                        accompagné d'une généreuse sauce aux oignons
+                        fondants et parfumés.
+                    </p>
+
+
+                    <footer class="menu-product-footer">
+
+                        <span class="price">
+                            6 500 F CFA
+                        </span>
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Diminuer la quantité"
+                        >
+                            -
+                        </button>
+
+                        <input
+                            type="number"
+                            class="quantity-input"
+                            value="1"
+                            min="1"
+                            aria-label="Quantité"
+                        >
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Augmenter la quantité"
+                        >
+                            +
+                        </button>
+
+
+                        <div class="menu-actions-block">
+
+                            <a
+                                href="plat.html?id=poulet-yassa"
+                                class="btn-action-outline"
+                            >
+                                Détails
+                            </a>
+
+                            <button
+                                type="button"
+                                class="btn-add-cart-dynamic"
+                                data-id="poulet-yassa"
+                                data-name="Poulet Yassa Prestige"
+                                data-price="6500"
+                            >
+                                Ajouter 🛒
+                            </button>
+
+                        </div>
+
+                    </footer>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- ================= PLAT 12 ================= -->
+
+            <article class="menu-product-card">
+
+                <figure class="product-figure">
+
+                    <img
+                        src="../imag.html/plat.html/dibiboeuf.jpg"
+                        alt="Brochettes de Bœuf Signature"
+                        class="menu-product-img"
+                    >
+
+                </figure>
+
+
+                <div class="menu-product-info">
+
+                    <h3>Brochettes de Bœuf Signature</h3>
+
+                    <p>
+                        Tendres morceaux de bœuf marinés aux épices,
+                        grillés avec soin et servis avec une garniture
+                        maison savoureuse.
+                    </p>
+
+
+                    <footer class="menu-product-footer">
+
+                        <span class="price">
+                            5 500 F CFA
+                        </span>
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Diminuer la quantité"
+                        >
+                            -
+                        </button>
+
+                        <input
+                            type="number"
+                            class="quantity-input"
+                            value="1"
+                            min="1"
+                            aria-label="Quantité"
+                        >
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Augmenter la quantité"
+                        >
+                            +
+                        </button>
+
+
+                        <div class="menu-actions-block">
+
+                            <a
+                                href="plat.html?id=brochette-boeuf"
+                                class="btn-action-outline"
+                            >
+                                Détails
+                            </a>
+
+                            <button
+                                type="button"
+                                class="btn-add-cart-dynamic"
+                                data-id="brochette-boeuf"
+                                data-name="Brochettes de Bœuf Signature"
+                                data-price="5500"
+                            >
+                                Ajouter 🛒
+                            </button>
+
+                        </div>
+
+                    </footer>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- ================= PLAT 13 ================= -->
+
+            <article class="menu-product-card">
+
+                <figure class="product-figure">
+
+                    <img
+                        src="../imag.html/plat.html/akoume2.jpg"
+                        alt="Akoumé et Sauce Adémè"
+                        class="menu-product-img"
+                    >
+
+                </figure>
+
+
+                <div class="menu-product-info">
+
+                    <h3>Akoumé &amp; Sauce Adémè</h3>
+
+                    <p>
+                        Une authentique spécialité togolaise composée
+                        d'un akoumé moelleux accompagné d'une savoureuse
+                        sauce adémè aux notes délicatement parfumées.
+                    </p>
+
+
+                    <footer class="menu-product-footer">
+
+                        <span class="price">
+                            5 500 F CFA
+                        </span>
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Diminuer la quantité"
+                        >
+                            -
+                        </button>
+
+                        <input
+                            type="number"
+                            class="quantity-input"
+                            value="1"
+                            min="1"
+                            aria-label="Quantité"
+                        >
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Augmenter la quantité"
+                        >
+                            +
+                        </button>
+
+
+                        <div class="menu-actions-block">
+
+                            <a
+                                href="plat.html?id=akoume"
+                                class="btn-action-outline"
+                            >
+                                Détails
+                            </a>
+
+                            <button
+                                type="button"
+                                class="btn-add-cart-dynamic"
+                                data-id="akoume"
+                                data-name="Akoumé & Sauce Adémè"
+                                data-price="5500"
+                            >
+                                Ajouter 🛒
+                            </button>
+
+                        </div>
+
+                    </footer>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- ================= PLAT 14 ================= -->
+
+            <article class="menu-product-card">
+
+                <figure class="product-figure">
+
+                    <img
+                        src="../imag.html/plat.html/djekoume.jpg"
+                        alt="Djenkoumé et Poulet Grillé"
+                        class="menu-product-img"
+                    >
+
+                </figure>
+
+
+                <div class="menu-product-info">
+
+                    <h3>Djenkoumé &amp; Poulet Grillé</h3>
+
+                    <p>
+                        Djenkoumé traditionnel accompagné de poulet grillé,
+                        d'une garniture généreuse et d'une sauce pimentée
+                        préparée maison.
+                    </p>
+
+
+                    <footer class="menu-product-footer">
+
+                        <span class="price">
+                            6 500 F CFA
+                        </span>
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Diminuer la quantité"
+                        >
+                            -
+                        </button>
+
+                        <input
+                            type="number"
+                            class="quantity-input"
+                            value="1"
+                            min="1"
+                            aria-label="Quantité"
+                        >
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Augmenter la quantité"
+                        >
+                            +
+                        </button>
+
+
+                        <div class="menu-actions-block">
+
+                            <a
+                                href="plat.html?id=djenkoume"
+                                class="btn-action-outline"
+                            >
+                                Détails
+                            </a>
+
+                            <button
+                                type="button"
+                                class="btn-add-cart-dynamic"
+                                data-id="djenkoume"
+                                data-name="Djenkoumé & Poulet Grillé"
+                                data-price="6500"
+                            >
+                                Ajouter 🛒
+                            </button>
+
+                        </div>
+
+                    </footer>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- ================= PLAT 15 ================= -->
+
+            <article class="menu-product-card">
+
+                <figure class="product-figure">
+
+                    <img
+                        src="../imag.html/plat.html/alloco piment.webp"
+                        alt="Alloco et Poulet Grillé"
+                        class="menu-product-img"
+                    >
+
+                </figure>
+
+
+                <div class="menu-product-info">
+
+                    <h3>Alloco &amp; Poulet Grillé</h3>
+
+                    <p>
+                        Bananes plantain mûres dorées à souhait,
+                        accompagnées de poulet grillé, d'une garniture
+                        généreuse et d'une sauce pimentée maison.
+                    </p>
+
+
+                    <footer class="menu-product-footer">
+
+                        <span class="price">
+                            5 500 F CFA
+                        </span>
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Diminuer la quantité"
+                        >
+                            -
+                        </button>
+
+                        <input
+                            type="number"
+                            class="quantity-input"
+                            value="1"
+                            min="1"
+                            aria-label="Quantité"
+                        >
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Augmenter la quantité"
+                        >
+                            +
+                        </button>
+
+
+                        <div class="menu-actions-block">
+
+                            <a
+                                href="plat.html?id=alloco"
+                                class="btn-action-outline"
+                            >
+                                Détails
+                            </a>
+
+                            <button
+                                type="button"
+                                class="btn-add-cart-dynamic"
+                                data-id="alloco"
+                                data-name="Alloco & Poulet Grillé"
+                                data-price="5500"
+                            >
+                                Ajouter 🛒
+                            </button>
+
+                        </div>
+
+                    </footer>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- ================= PLAT 16 ================= -->
+
+            <article class="menu-product-card">
+
+                <figure class="product-figure">
+
+                    <img
+                        src="../imag.html/plat.html/ablo2.jpg"
+                        alt="Ablo Royal et Poulet Grillé"
+                        class="menu-product-img"
+                    >
+
+                </figure>
+
+
+                <div class="menu-product-info">
+
+                    <h3>Ablo Royal &amp; Poulet Grillé</h3>
+
+                    <p>
+                        Ablo moelleux accompagné de poulet grillé,
+                        d'une garniture généreuse et d'une sauce maison
+                        délicatement relevée.
+                    </p>
+
+
+                    <footer class="menu-product-footer">
+
+                        <span class="price">
+                            5 500 F CFA
+                        </span>
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Diminuer la quantité"
+                        >
+                            -
+                        </button>
+
+                        <input
+                            type="number"
+                            class="quantity-input"
+                            value="1"
+                            min="1"
+                            aria-label="Quantité"
+                        >
+
+                        <button
+                            type="button"
+                            class="qty-btn"
+                            aria-label="Augmenter la quantité"
+                        >
+                            +
+                        </button>
+
+
+                        <div class="menu-actions-block">
+
+                            <a
+                                href="plat.html?id=ablo"
+                                class="btn-action-outline"
+                            >
+                                Détails
+                            </a>
+
+                            <button
+                                type="button"
+                                class="btn-add-cart-dynamic"
+                                data-id="ablo"
+                                data-name="Ablo Royal & Poulet Grillé"
+                                data-price="5500"
+                            >
+                                Ajouter 🛒
+                            </button>
+
+                        </div>
+
+                    </footer>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+
+<!-- =====================================================
+     PIED DE PAGE
+     ===================================================== -->
+
+<footer class="main-footer">
+
+    <p>
+        &copy; 2026 Miroir des Saveurs. Tous droits réservés.
+    </p>
+
+</footer>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT DU PANIER
+     ===================================================== -->
+
+<script src="../js/script.js"></script>
+
+
+</body>
+
+</html>

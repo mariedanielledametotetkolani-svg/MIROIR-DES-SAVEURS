@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Miroir des Saveurs - Détail du plat</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+    <!-- =====================================================
+         EN-TÊTE
+         ===================================================== -->
+
+    <header class="main-header">
+
+        <div class="logo">
+            <span class="logo-text">Miroir des Saveurs</span>
+        </div>
+
+        <nav class="navigation" aria-label="Menu principal">
+
+            <a href="index.html" class="nav-link">
+                Accueil
+            </a>
+
+            <a href="menu.html" class="nav-link active">
+                Menu
+            </a>
+
+            <a href="apropos.html" class="nav-link">
+                À propos
+            </a>
+
+            <a href="contact.html" class="nav-link">
+                Contact
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =====================================================
+         CONTENU PRINCIPAL
+         ===================================================== -->
+
+    <main>
+
+        <!-- =================================================
+             DÉTAIL DU PLAT
+             ================================================= -->
+
+        <section class="plat-detail-section">
+
+            <div class="plat-detail-container">
+
+                <!-- IMAGE DU PLAT -->
+
+                <div class="plat-image-container">
+
+                    <img
+                        src="../imag.html/plat.html/alloco piment.webp"
+                        alt="Alloco"
+                        class="plat-detail-image"
+                    >
+
+                </div>
+
+
+                <!-- INFORMATIONS DU PLAT -->
+
+                <div class="plat-info-container">
+
+                    <h1>Alloco</h1>
+
+                    <p class="plat-price">
+                        5 500 F CFA
+                    </p>
+
+                    <div class="plat-description">
+
+                        <p>
+                            Des bananes plantains mûres, dorées à la perfection,
+                            croustillantes à l'extérieur et fondantes à l'intérieur.
+                        </p>
+
+                    </div>
+
+
+                    <div class="plat-information">
+
+                        <h2>Ingrédients</h2>
+
+                        <p>
+                            Plantain mûr, huile, sel et épices.
+                        </p>
+
+                    </div>
+
+
+                    <div class="plat-information">
+
+                        <h2>Préparation</h2>
+
+                        <p>
+                            Les plantains sont découpés puis frits jusqu'à
+                            obtenir une belle couleur dorée.
+                        </p>
+
+                    </div>
+
+
+                    <div class="plat-information">
+
+                        <h2>À déguster avec</h2>
+
+                        <p>
+                            Poulet grillé, poisson ou sauce maison.
+                        </p>
+
+                    </div>
+
+
+                    <!-- QUANTITÉ -->
+
+                    <div class="quantity-selector">
+
+                        <button
+                            type="button"
+                            id="btn-minus"
+                            aria-label="Diminuer la quantité"
+                        >
+                            −
+                        </button>
+
+                        <span id="plat-quantity">1</span>
+
+                        <button
+                            type="button"
+                            id="btn-plus"
+                            aria-label="Augmenter la quantité"
+                        >
+                            +
+                        </button>
+
+                    </div>
+
+
+                    <!-- PANIER -->
+
+                    <button
+                        type="button"
+                        id="add-to-cart-btn"
+                        class="btn-add-cart-dynamic"
+                        data-id="alloco"
+                        data-name="Alloco"
+                        data-price="5500"
+                    >
+                        🛒 Ajouter au panier
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             SUGGESTIONS
+             ================================================= -->
+
+        <section class="suggestions-section">
+
+            <div class="section-title">
+
+                <h2>
+                    Vous pourriez également aimer
+                </h2>
+
+            </div>
+
+
+            <!-- GRILLE DES SUGGESTIONS -->
+
+            <div class="suggestions-grid">
+
+
+                <!-- ================= ABLO ================= -->
+
+                <article class="suggestion-card">
+
+                    <div class="suggestion-image">
+
+                        <img
+                            src="../imag.html/plat.html/ablo.jpg"
+                            alt="Ablo"
+                        >
+
+                    </div>
+
+                    <div class="suggestion-card-content">
+
+                        <h3>
+                            Ablo
+                        </h3>
+
+                        <p>
+                            Moelleux et légèrement sucré.
+                        </p>
+
+                        <strong>
+                            5 500 F CFA
+                        </strong>
+
+                        <a
+                            href="plat.html"
+                            class="btn-action-outline"
+                        >
+                            Voir le plat
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ============== THIÉBOUDIENNE ============== -->
+
+                <article class="suggestion-card">
+
+                    <div class="suggestion-image">
+
+                        <img
+                            src="../imag.html/plat.html/thieboudienne.jpeg"
+                            alt="Thiéboudienne"
+                        >
+
+                    </div>
+
+                    <div class="suggestion-card-content">
+
+                        <h3>
+                            Thiéboudienne
+                        </h3>
+
+                        <p>
+                            Riz parfumé, poisson et légumes.
+                        </p>
+
+                        <strong>
+                            5 500 F CFA
+                        </strong>
+
+                        <a
+                            href="plat.html"
+                            class="btn-action-outline"
+                        >
+                            Voir le plat
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ================= FOUFOU ================= -->
+
+                <article class="suggestion-card">
+
+                    <div class="suggestion-image">
+
+                        <img
+                            src="../imag.html/plat.html/foufou.jpg"
+                            alt="Foufou"
+                        >
+
+                    </div>
+
+                    <div class="suggestion-card-content">
+
+                        <h3>
+                            Foufou
+                        </h3>
+
+                        <p>
+                            Une texture généreuse à savourer avec sa sauce.
+                        </p>
+
+                        <strong>
+                            4 500 F CFA
+                        </strong>
+
+                        <a
+                            href="plat.html"
+                            class="btn-action-outline"
+                        >
+                            Voir le plat
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ============== JUS DE BOUYE ============== -->
+
+                <article class="suggestion-card">
+
+                    <div class="suggestion-image">
+
+                        <img
+                            src="../imag.html/plat.html/jus bouye.jpeg"
+                            alt="Jus de Bouye"
+                        >
+
+                    </div>
+
+                    <div class="suggestion-card-content">
+
+                        <h3>
+                            Jus de Bouye
+                        </h3>
+
+                        <p>
+                            Une boisson fraîche au goût naturellement fruité.
+                        </p>
+
+                        <strong>
+                            1 500 F CFA
+                        </strong>
+
+                        <a
+                            href="plat.html"
+                            class="btn-action-outline"
+                        >
+                            Voir le plat
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         PIED DE PAGE
+         ===================================================== -->
+
+    <footer class="main-footer">
+
+        <div class="footer-container">
+
+
+            <!-- MARQUE -->
+
+            <div class="footer-brand">
+
+                <h2>
+                    Miroir des Saveurs
+                </h2>
+
+                <p>
+                    L'élégance des saveurs africaines,
+                    dans votre assiette.
+                </p>
+
+            </div>
+
+
+            <!-- NAVIGATION -->
+
+            <div class="footer-links">
+
+                <h3>
+                    Navigation
+                </h3>
+
+                <a href="index.html">
+                    Accueil
+                </a>
+
+                <a href="menu.html">
+                    Menu
+                </a>
+
+                <a href="apropos.html">
+                    À propos
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+            </div>
+
+
+            <!-- CONTACT -->
+
+            <div class="footer-contact">
+
+                <h3>
+                    Contact
+                </h3>
+
+                <p>
+                    📞 +221 78 143 09 06
+                </p>
+
+                <p>
+                    📧 miroirdessaveurstg@gmail.com
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- COPYRIGHT -->
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 Miroir des Saveurs.
+                Tous droits réservés.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="../js/script.js"></script>
+
+</body>
+</html>

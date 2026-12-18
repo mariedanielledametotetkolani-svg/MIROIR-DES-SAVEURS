@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Miroir des Saveurs - Notre Menu Gastronomique</title>
+
+    <!-- Feuille de style principale -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Polices Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- =========================================================
+         BARRE DE NAVIGATION
+         ========================================================= -->
+
+    <header class="main-header">
+
+        <div class="logo">
+            <span class="logo-text">Miroir des Saveurs</span>
+        </div>
+
+        <nav class="navigation" aria-label="Menu principal">
+
+            <a href="index.html" class="nav-link">
+                Accueil
+            </a>
+
+            <a href="menu.html" class="nav-link active">
+                Menu
+            </a>
+
+            <a href="apropos.html" class="nav-link">
+                À propos
+            </a>
+
+            <a href="contact.html" class="nav-link">
+                Contact
+            </a>
+
+        </nav>
+
+        <div class="header-actions">
+
+            <a href="panier.html"
+               class="cart-btn"
+               aria-label="Voir le panier e-commerce">
+
+                🛒
+
+                <span
+                    class="cart-count"
+                    id="global-cart-count">
+                    0
+                </span>
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================================
+         CONTENU PRINCIPAL
+         ========================================================= -->
+
+    <main class="container page-checkout">
+
+        <h1 class="page-title">
+            Finaliser votre commande
+        </h1>
+
+        <p class="page-subtitle">
+            Plus que quelques étapes pour savourer les créations
+            de Miroir des Saveurs.
+        </p>
+
+
+        <div class="checkout-grid">
+
+
+            <!-- =================================================
+                 FORMULAIRE
+                 ================================================= -->
+
+            <section class="checkout-form-section">
+
+                <form
+                    id="main-order-form"
+                    action="https://formspree.io/f/meaojyoq"
+                    method="POST">
+
+                    <input
+                        type="hidden"
+                        name="next"
+                        value="index.html"
+                    >
+
+
+                    <!-- ÉTAPE 1 -->
+
+                    <fieldset class="form-step">
+
+                        <legend>
+                            1. Vos informations personnelles
+                        </legend>
+
+
+                        <div class="form-group">
+
+                            <label for="order-fullname">
+                                Nom et Prénom *
+                            </label>
+
+                            <input
+                                type="text"
+                                id="order-fullname"
+                                name="fullname"
+                                required
+                                placeholder="Votre nom et prénom"
+                            >
+
+                        </div>
+
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="order-phone">
+                                    Numéro de téléphone *
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    id="order-phone"
+                                    name="phone"
+                                    required
+                                    placeholder="Ex : 77 123 45 67"
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="order-email">
+                                    Adresse e-mail
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="order-email"
+                                    name="email"
+                                    placeholder="Ex : exemple@email.com"
+                                >
+
+                            </div>
+
+                        </div>
+
+                    </fieldset>
+
+
+                    <!-- ÉTAPE 2 -->
+
+                    <fieldset class="form-step">
+
+                        <legend>
+                            2. Mode de retrait & Horaire
+                        </legend>
+
+
+                        <div class="form-group">
+
+                            <label>
+                                Comment souhaitez-vous récupérer
+                                votre commande ? *
+                            </label>
+
+
+                            <div class="radio-tile-group">
+
+                                <label class="radio-tile-label">
+
+                                    <input
+                                        type="radio"
+                                        name="delivery-method"
+                                        value="livraison"
+                                        checked
+                                        id="method-delivery"
+                                    >
+
+                                    <span class="radio-tile-text">
+                                        🚚 Livraison
+                                    </span>
+
+                                </label>
+
+
+                                <label class="radio-tile-label">
+
+                                    <input
+                                        type="radio"
+                                        name="delivery-method"
+                                        value="retrait"
+                                        id="method-pickup"
+                                    >
+
+                                    <span class="radio-tile-text">
+                                        🛍️ Retrait au restaurant
+                                    </span>
+
+                                </label>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- ADRESSE -->
+
+                        <div
+                            class="form-group"
+                            id="checkout-address-block">
+
+                            <label for="order-address">
+                                Adresse complète de livraison *
+                            </label>
+
+                            <input
+                                type="text"
+                                id="order-address"
+                                name="address"
+                                placeholder="Votre adresse complète"
+                            >
+
+                        </div>
+
+
+                        <!-- HEURE -->
+
+                        <div class="form-group">
+
+                            <label for="order-target-time">
+                                Heure souhaitée *
+                            </label>
+
+                            <input
+                                type="time"
+                                id="order-target-time"
+                                name="target-time"
+                                required
+                            >
+
+                            <span class="form-help">
+                                Prévoir au minimum 30 minutes
+                                de préparation.
+                            </span>
+
+                        </div>
+
+                    </fieldset>
+
+
+                    <!-- ÉTAPE 3 -->
+
+                    <fieldset class="form-step">
+
+                        <legend>
+                            3. Mode de paiement
+                        </legend>
+
+
+                        <div class="form-group">
+
+                            <label for="payment-method">
+                                Sélectionnez votre moyen de paiement *
+                            </label>
+
+                            <select
+                                id="payment-method"
+                                name="payment-method"
+                                required>
+
+                                <option
+                                    value=""
+                                    disabled
+                                    selected>
+                                    -- Choisir une option --
+                                </option>
+
+                                <option value="wave">
+                                    📱 Wave
+                                </option>
+
+                                <option value="orange-money">
+                                    📱 Orange Money
+                                </option>
+
+                                <option value="especes">
+                                    💵 Espèces à la livraison
+                                </option>
+
+                                <option value="retrait-especes">
+                                    💵 Espèces au restaurant
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </fieldset>
+
+
+                    <!-- VALIDATION -->
+
+                    <div class="form-actions">
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary btn-block"
+                            id="submit-order-btn">
+
+                            ✅ Confirmer ma commande
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </section>
+
+
+            <!-- =================================================
+                 RÉCAPITULATIF DU PANIER
+                 ================================================= -->
+
+            <aside class="checkout-summary-section">
+
+                <div class="sticky-summary-box">
+
+                    <h2>
+                        Votre panier
+                    </h2>
+
+
+                    <!-- ARTICLES -->
+
+                    <ul
+                        class="checkout-items-list"
+                        id="checkout-items-preview">
+
+                    </ul>
+
+
+                    <!-- TOTAUX -->
+
+                    <div class="summary-totals">
+
+                        <div class="summary-line">
+
+                            <span>
+                                Sous-total
+                            </span>
+
+                            <span id="checkout-subtotal">
+                                0 F CFA
+                            </span>
+
+                        </div>
+
+
+                        <div
+                            class="summary-line"
+                            id="delivery-fee-line">
+
+                            <span>
+                                Frais de livraison
+                            </span>
+
+                            <span id="checkout-delivery">
+                                1 000 F CFA
+                            </span>
+
+                        </div>
+
+
+                        <hr class="summary-divider">
+
+
+                        <div class="summary-line checkout-total-row">
+
+                            <span>
+                                Total à payer
+                            </span>
+
+                            <span id="checkout-total">
+                                0 F CFA
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+
+    <!-- =========================================================
+         FOOTER
+         ========================================================= -->
+
+    <footer class="main-footer">
+
+        <p>
+            &copy; 2026 Miroir des Saveurs. Tous droits réservés.
+        </p>
+
+    </footer>
+
+
+    <!-- =========================================================
+         JAVASCRIPT
+         ========================================================= -->
+
+    <script src="../js/script.js"></script>
+
+
+    <!-- =========================================================
+         CALCUL DU TOTAL DE LA COMMANDE
+         ========================================================= -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            /* Récupération du même panier que panier.html */
+
+            let panier = JSON.parse(
+                localStorage.getItem("miroir_panier")
+            ) || [];
+
+
+            /* Éléments HTML */
+
+            const liste = document.getElementById(
+                "checkout-items-preview"
+            );
+
+            const sousTotalElement = document.getElementById(
+                "checkout-subtotal"
+            );
+
+            const livraisonElement = document.getElementById(
+                "checkout-delivery"
+            );
+
+            const totalElement = document.getElementById(
+                "checkout-total"
+            );
+
+
+            /* Format des prix */
+
+            function formatPrix(nombre) {
+
+                return Number(nombre).toLocaleString("fr-FR")
+                    + " F CFA";
+
+            }
+
+
+            /* Affichage du panier */
+
+            liste.innerHTML = "";
+
+
+            /* Panier vide */
+
+            if (panier.length === 0) {
+
+                liste.innerHTML = `
+                    <li>
+                        Votre panier est actuellement vide.
+                    </li>
+                `;
+
+                sousTotalElement.textContent = "0 F CFA";
+
+                livraisonElement.textContent = "0 F CFA";
+
+                totalElement.textContent = "0 F CFA";
+
+                return;
+
+            }
+
+
+            /* Calcul */
+
+            let sousTotal = 0;
+
+
+            panier.forEach(function (article) {
+
+                const prix = Number(article.price) || 0;
+
+                const quantite = Number(article.quantite) || 1;
+
+                const totalArticle = prix * quantite;
+
+
+                sousTotal += totalArticle;
+
+
+                /* Afficher l'article */
+
+                const li = document.createElement("li");
+
+                li.className = "checkout-item";
+
+
+                li.innerHTML = `
+                    <div>
+                        <strong>${article.name}</strong>
+                        <br>
+                        <span>
+                            ${quantite} × ${formatPrix(prix)}
+                        </span>
+                    </div>
+
+                    <strong>
+                        ${formatPrix(totalArticle)}
+                    </strong>
+                `;
+
+
+                liste.appendChild(li);
+
+            });
+
+
+            /* Frais de livraison */
+
+            let fraisLivraison = 1000;
+
+
+            /* Vérifier le mode de retrait */
+
+            const livraison = document.querySelector(
+                'input[name="delivery-method"][value="livraison"]'
+            );
+
+            const retrait = document.querySelector(
+                'input[name="delivery-method"][value="retrait"]'
+            );
+
+
+            function recalculerTotal() {
+
+                if (retrait.checked) {
+
+                    fraisLivraison = 0;
+
+                } else {
+
+                    fraisLivraison = 1000;
+
+                }
+
+
+                const total = sousTotal + fraisLivraison;
+
+
+                sousTotalElement.textContent =
+                    formatPrix(sousTotal);
+
+                livraisonElement.textContent =
+                    formatPrix(fraisLivraison);
+
+                totalElement.textContent =
+                    formatPrix(total);
+
+            }
+
+
+            /* Calcul initial */
+
+            recalculerTotal();
+
+
+            /* Recalcul lorsque le client change
+               Livraison / Retrait */
+
+            livraison.addEventListener(
+                "change",
+                recalculerTotal
+            );
+
+            retrait.addEventListener(
+                "change",
+                recalculerTotal
+            );
+
+
+            /* Compteur du panier */
+
+            const compteur = document.getElementById(
+                "global-cart-count"
+            );
+
+
+            if (compteur) {
+
+                let quantiteTotale = 0;
+
+
+                panier.forEach(function (article) {
+
+                    quantiteTotale +=
+                        Number(article.quantite) || 0;
+
+                });
+
+
+                compteur.textContent = quantiteTotale;
+
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>
